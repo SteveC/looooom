@@ -65,7 +65,7 @@ group :test do
 end
 
 gem "devise", "~> 5.0"
-gem "stripe", "~> 19.1"
+gem "stripe", "~> 19.2"
 gem "aws-sdk-s3", "~> 1.221"
 gem "cloudflare-email", "~> 0.1.0"
 gem "sidekiq", "~> 8.1"
