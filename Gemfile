@@ -71,7 +71,7 @@ gem "cloudflare-email", "~> 0.1.0"
 gem "sidekiq", "~> 8.1"
 gem "redis", ">= 4.0.1"
 gem "sentry-ruby", "~> 6.5"
-gem "sentry-rails", "~> 6.5"
+gem "sentry-rails", "~> 6.6"
 gem "omniauth", "~> 2.1"
 gem "omniauth-google-oauth2", "~> 1.2"
 
